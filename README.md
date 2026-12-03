@@ -1,0 +1,1 @@
+# CapCut-Telegram-Redirect-Removal
